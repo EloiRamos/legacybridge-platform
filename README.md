@@ -4,6 +4,10 @@
 
 > **Simulated engagement.** Brightwater Industrial Supply Group, its people, history and figures are fictional. HALDEN ERP 3.1 and SKARVIK OES 4 are simulators built for this project. There is no real customer, deployment or business outcome, and nothing here is measured against one.
 
+[![Watch the LegacyBridge Platform video case study on YouTube (2 min 43 s)](docs/portfolio/video/LegacyBridge_FDE_Thumbnail_v1.0.png)](https://youtu.be/8KhG-c1BBUc)
+
+> **▶ [Watch the video case study (2 min 43 s)](https://youtu.be/8KhG-c1BBUc).** A Forward Deployed Engineering case study based on a simulated enterprise engagement: the integration problem, controlled approvals, recovery from unknown outcomes, the governed assistant and the handover. The picture above is a designed thumbnail around a real console capture.
+
 A distributor's order desk works on two old systems nobody may change. HALDEN can book an order after the caller has timed out. SKARVIK answers hours later, or never. Re-sending risks a duplicate; not re-sending risks a lost order. LegacyBridge lets a person prepare an order (or ask an assistant to draft it), lets a *second* person approve exactly that version, hands it over **at most once per authorization**, and then reads the legacy system to find out what happened. Where the evidence does not settle it, the order says so.
 
 ![Overview of the console: approvals waiting, one unknown outcome, one order that needs a decision, both legacy systems reachable, recent outcomes](docs/portfolio/screenshots/01-dashboard.png)

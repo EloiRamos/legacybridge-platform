@@ -42,3 +42,5 @@ docs/architecture/ARCHITECTURE.md|| Exactly-once business effect on HALDEN |
 docs/architecture/ARCHITECTURE.md|No automatic resend of a non-idempotent write
 docs/architecture/ARCHITECTURE.md|Production readiness or commercial outcomes
 docs/api/API.md|not bound to the body
+# Video case study: "Forward Deployed Engineering" is the name of a discipline, not a claim that anything was deployed
+README.md|A Forward Deployed Engineering case study based on a simulated enterprise engagement
